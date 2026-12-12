@@ -286,6 +286,34 @@ a:hover,.nav-menu summary:hover{color:var(--soft)}
 .now.release .left{font-size:11px;font-weight:700;letter-spacing:.08em;margin:0 0 12px}
 .now.release .buy{display:inline-block;padding:15px 28px}
 @media (min-width:760px){.now.release{padding:40px;grid-template-columns:1.1fr 1fr}}
+
+/* shop overview + drawings with a sale price (2026-12-12) */
+.shop-grid{max-width:1120px;margin:0 auto 88px;padding:0 var(--g);display:grid;gap:64px}
+.shop-card .pic{display:flex;align-items:center;justify-content:center;aspect-ratio:4/5}
+.shop-card .pic img{width:100%;height:100%;object-fit:contain}
+.shop-card h2{font-size:18px;line-height:1.3;margin:0;letter-spacing:.03em}
+.shop-card .sub{margin:4px 0 12px;color:var(--soft)}
+.shop-card .price{font-size:24px;margin:0;line-height:1}
+.sale{margin:18px 0 8px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#a0781e}
+.sale.plain{color:var(--soft);font-weight:400}
+.price s{color:var(--soft);font-weight:400;font-size:.6em;margin-right:4px}
+[hidden]{display:none!important}
+.product-info .sale{margin:24px 0 0}
+.product-info .sale+.price{margin-top:10px}
+.drawings{display:grid;grid-template-columns:1fr 1fr;gap:32px 16px;align-items:end}
+.drawing .open{display:block;width:100%;cursor:zoom-in}
+.drawing img{width:100%;height:auto}
+.drawing figcaption{display:flex;flex-wrap:wrap;gap:2px 10px;text-align:left;font-size:11px}
+.drawing figcaption b{color:var(--ink);flex-basis:100%}
+.drawing figcaption a{margin-left:auto;color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.drawing figcaption .dim{margin-left:auto}
+@media (min-width:760px){.shop-grid{grid-template-columns:1fr 1fr;gap:56px}.drawings{gap:48px 28px}}
+/* phone: title + price above the drawings (the full info comes after them) */
+.drawings-top h2{font-size:22px;line-height:1.3;margin:0}
+.drawings-top .sale{margin:8px 0}
+.drawings-top .price{font-size:28px;line-height:1;margin:0}
+.drawings-top .price span{font-size:11px;font-weight:400;color:var(--soft)}
+@media (min-width:760px){.drawings-top{display:none}}
 </style>
 </head>
 <body class="">

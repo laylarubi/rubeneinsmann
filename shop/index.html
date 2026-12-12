@@ -286,6 +286,34 @@ a:hover,.nav-menu summary:hover{color:var(--soft)}
 .now.release .left{font-size:11px;font-weight:700;letter-spacing:.08em;margin:0 0 12px}
 .now.release .buy{display:inline-block;padding:15px 28px}
 @media (min-width:760px){.now.release{padding:40px;grid-template-columns:1.1fr 1fr}}
+
+/* shop overview + drawings with a sale price (2026-12-12) */
+.shop-grid{max-width:1120px;margin:0 auto 88px;padding:0 var(--g);display:grid;gap:64px}
+.shop-card .pic{display:flex;align-items:center;justify-content:center;aspect-ratio:4/5}
+.shop-card .pic img{width:100%;height:100%;object-fit:contain}
+.shop-card h2{font-size:18px;line-height:1.3;margin:0;letter-spacing:.03em}
+.shop-card .sub{margin:4px 0 12px;color:var(--soft)}
+.shop-card .price{font-size:24px;margin:0;line-height:1}
+.sale{margin:18px 0 8px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#a0781e}
+.sale.plain{color:var(--soft);font-weight:400}
+.price s{color:var(--soft);font-weight:400;font-size:.6em;margin-right:4px}
+[hidden]{display:none!important}
+.product-info .sale{margin:24px 0 0}
+.product-info .sale+.price{margin-top:10px}
+.drawings{display:grid;grid-template-columns:1fr 1fr;gap:32px 16px;align-items:end}
+.drawing .open{display:block;width:100%;cursor:zoom-in}
+.drawing img{width:100%;height:auto}
+.drawing figcaption{display:flex;flex-wrap:wrap;gap:2px 10px;text-align:left;font-size:11px}
+.drawing figcaption b{color:var(--ink);flex-basis:100%}
+.drawing figcaption a{margin-left:auto;color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.drawing figcaption .dim{margin-left:auto}
+@media (min-width:760px){.shop-grid{grid-template-columns:1fr 1fr;gap:56px}.drawings{gap:48px 28px}}
+/* phone: title + price above the drawings (the full info comes after them) */
+.drawings-top h2{font-size:22px;line-height:1.3;margin:0}
+.drawings-top .sale{margin:8px 0}
+.drawings-top .price{font-size:28px;line-height:1;margin:0}
+.drawings-top .price span{font-size:11px;font-weight:400;color:var(--soft)}
+@media (min-width:760px){.drawings-top{display:none}}
 </style>
 </head>
 <body class="">
@@ -295,22 +323,14 @@ a:hover,.nav-menu summary:hover{color:var(--soft)}
   <details class="nav-menu"><summary>Menu</summary><nav aria-label="Main"><a href="../works/">Works</a><a href="../exhibitions/">Exhibitions</a><a href="../press/">Press</a><a href="../shop/" aria-current=page>Shop</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav></details>
 </header>
 <main>
-<div class="product"><div class="product-media"><button class="open main" type="button" data-i="0" aria-label="View all 6 photos"><img src="../img/shop-screenprint-1400.webp" srcset="../img/shop-screenprint-800.webp 800w, ../img/shop-screenprint-1400.webp 1400w, ../img/shop-screenprint-2000.webp 2000w" sizes="(min-width: 760px) 55vw, 92vw" width="2194" height="2743" alt="St. Michelin (Saint of the Travelers) — silkscreen print by Ruben Einsmann" fetchpriority="high" decoding="async"></button><div class="thumbs"><button class="open" type="button" data-i="1" aria-label="View photo 02"><img src="../img/shop-screenprint-01-detail-texture-thumb.webp" alt="" loading="lazy" decoding="async"></button><button class="open" type="button" data-i="2" aria-label="View photo 03"><img src="../img/shop-screenprint-02-angle-gold-thumb.webp" alt="" loading="lazy" decoding="async"></button><button class="open" type="button" data-i="3" aria-label="View photo 04"><img src="../img/shop-screenprint-03-edition-stack-upright-thumb.webp" alt="" loading="lazy" decoding="async"></button><button class="open" type="button" data-i="4" aria-label="View photo 05"><img src="../img/shop-screenprint-04-edition-stack-thumb.webp" alt="" loading="lazy" decoding="async"></button><button class="open" type="button" data-i="5" aria-label="View photo 06"><img src="../img/shop-screenprint-05-edition-stack-side-thumb.webp" alt="" loading="lazy" decoding="async"></button></div></div><div class="product-info"><p class="status">22 of 25 available</p><h1>St. Michelin (Saint of the Travelers)</h1><p class="sub">Silkscreen print, 2026</p><p class="price">€180 <span>per print, excl. VAT</span></p><p class="delivery">Plus international delivery</p><a class="buy" href="mailto:rubieinsmann@gmail.com?subject=Print%20order%20%E2%80%94%20St.%20Michelin%20%28Saint%20of%20the%20Travelers%29&amp;body=Hello%20Ruben%2C%0A%0AI%20would%20like%20to%20order%20a%20print%20of%20St.%20Michelin%20%28Saint%20of%20the%20Travelers%29.%0A%0AFull%20name%3A%0ABilling%20address%3A%0AShipping%20address%20%28with%20country%29%3A%0ANumber%20of%20prints%3A%0A%0AThank%20you%21">Order this print</a><p class="buy-note">Opens an email to <a href="mailto:rubieinsmann@gmail.com">rubieinsmann@gmail.com</a></p><div class="order-how"><p>To order, please include in your email:</p><ul><li>Your full name</li><li>Billing address</li><li>Shipping address (with country)</li><li>Number of prints</li></ul></div><dl class="specs"><dt>Size</dt><dd>400 × 300 mm</dd><dt>Technique</dt><dd>Six-colour silkscreen, gold leaf &amp; puff ink additive</dd><dt>Paper</dt><dd>410 g/m² Lessebo Smooth</dd><dt>Edition</dt><dd>25, signed &amp; numbered</dd><dt>Printed by</dt><dd>Mr. Bacon Siebdruck, Berlin</dd><dt>Shipping</dt><dd>Worldwide</dd></dl></div></div><dialog class="gallery" aria-label="St. Michelin (Saint of the Travelers) — details"><button class="close" type="button" aria-label="Close">Close ×</button><div class="track"><figure class="slide"><img src="../img/shop-screenprint-1400.webp" srcset="../img/shop-screenprint-800.webp 800w, ../img/shop-screenprint-1400.webp 1400w, ../img/shop-screenprint-2000.webp 2000w" sizes="(min-width: 760px) 70vw, 100vw" width="2194" height="2743" alt="St. Michelin (Saint of the Travelers) — view 01" loading="lazy" decoding="async"><figcaption>01 / 06</figcaption></figure><figure class="slide"><img src="../img/shop-screenprint-01-detail-texture-1400.webp" srcset="../img/shop-screenprint-01-detail-texture-800.webp 800w, ../img/shop-screenprint-01-detail-texture-1400.webp 1400w, ../img/shop-screenprint-01-detail-texture-2000.webp 2000w" sizes="(min-width: 760px) 70vw, 100vw" width="2000" height="2500" alt="St. Michelin (Saint of the Travelers) — view 02" loading="lazy" decoding="async"><figcaption>02 / 06</figcaption></figure><figure class="slide"><img src="../img/shop-screenprint-02-angle-gold-1400.webp" srcset="../img/shop-screenprint-02-angle-gold-800.webp 800w, ../img/shop-screenprint-02-angle-gold-1400.webp 1400w, ../img/shop-screenprint-02-angle-gold-2000.webp 2000w" sizes="(min-width: 760px) 70vw, 100vw" width="2000" height="2500" alt="St. Michelin (Saint of the Travelers) — view 03" loading="lazy" decoding="async"><figcaption>03 / 06</figcaption></figure><figure class="slide"><img src="../img/shop-screenprint-03-edition-stack-upright-1400.webp" srcset="../img/shop-screenprint-03-edition-stack-upright-800.webp 800w, ../img/shop-screenprint-03-edition-stack-upright-1400.webp 1400w, ../img/shop-screenprint-03-edition-stack-upright-2000.webp 2000w" sizes="(min-width: 760px) 70vw, 100vw" width="2000" height="2500" alt="St. Michelin (Saint of the Travelers) — view 04" loading="lazy" decoding="async"><figcaption>04 / 06</figcaption></figure><figure class="slide"><img src="../img/shop-screenprint-04-edition-stack-1400.webp" srcset="../img/shop-screenprint-04-edition-stack-800.webp 800w, ../img/shop-screenprint-04-edition-stack-1400.webp 1400w, ../img/shop-screenprint-04-edition-stack-2000.webp 2000w" sizes="(min-width: 760px) 70vw, 100vw" width="2000" height="2500" alt="St. Michelin (Saint of the Travelers) — view 05" loading="lazy" decoding="async"><figcaption>05 / 06</figcaption></figure><figure class="slide"><img src="../img/shop-screenprint-05-edition-stack-side-1400.webp" srcset="../img/shop-screenprint-05-edition-stack-side-800.webp 800w, ../img/shop-screenprint-05-edition-stack-side-1400.webp 1400w, ../img/shop-screenprint-05-edition-stack-side-2000.webp 2000w" sizes="(min-width: 760px) 70vw, 100vw" width="2000" height="2500" alt="St. Michelin (Saint of the Travelers) — view 06" loading="lazy" decoding="async"><figcaption>06 / 06</figcaption></figure></div><button class="prev" type="button" aria-label="Previous">←</button><button class="next" type="button" aria-label="Next">→</button></dialog>
+<div class="head"><h1>Shop</h1></div><div class="shop-grid"><article class="shop-card"><a href="buch-der-daemonen/"><span class="pic"><img src="../img/shop-buch-der-daemonen-2-025-1400.webp" srcset="../img/shop-buch-der-daemonen-2-025-800.webp 800w, ../img/shop-buch-der-daemonen-2-025-1400.webp 1400w, ../img/shop-buch-der-daemonen-2-025-2000.webp 2000w" sizes="(min-width: 760px) 45vw, 92vw" width="2480" height="3508" alt="Buch der Dämonen" fetchpriority="high" decoding="async"></span><p class="sale" data-after="">Christmas sale — until December 31</p><h2>Buch der Dämonen</h2><p class="sub">Original drawings on paper, 2023–2024</p><p class="price"><s data-after="">€640</s> <b data-after="€640">€350</b></p></a></article><article class="shop-card"><a href="st-michelin/"><span class="pic"><img src="../img/shop-screenprint-1400.webp" srcset="../img/shop-screenprint-800.webp 800w, ../img/shop-screenprint-1400.webp 1400w, ../img/shop-screenprint-2000.webp 2000w" sizes="(min-width: 760px) 45vw, 92vw" width="2194" height="2743" alt="St. Michelin (Saint of the Travelers)" fetchpriority="high" decoding="async"></span><p class="sale plain">10 of 25 available</p><h2>St. Michelin (Saint of the Travelers)</h2><p class="sub">Silkscreen print, 2026</p><p class="price"><b>€180</b></p></a></article></div>
 </main>
 <footer class="corner-bottom">
   <span>© 2026</span>
   <a href="https://www.instagram.com/rubeneinsmann/" rel="me">Instagram</a>
 </footer>
 <script>
-const g=document.querySelector('.gallery'),t=g.querySelector('.track');
-const go=d=>t.scrollBy({left:d*t.clientWidth,behavior:'smooth'});
-const show=(n=0)=>{t.querySelectorAll('img').forEach(i=>i.loading='eager');g.showModal();t.scrollLeft=n*t.clientWidth};
-document.querySelectorAll('.open').forEach(b=>b.onclick=()=>show(+(b.dataset.i||0)));
-g.querySelector('.close').onclick=()=>g.close();
-g.querySelector('.prev').onclick=()=>go(-1);
-g.querySelector('.next').onclick=()=>go(1);
-if(location.hash==='#details')show();
-g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+if(Date.now()>=Date.parse('2027-01-01T00:00:00+01:00'))document.querySelectorAll('[data-after]').forEach(e=>{e.textContent=e.dataset.after;e.hidden=!e.dataset.after});
 </script>
 </body>
 </html>
